@@ -18,7 +18,7 @@ SIMBOLOS_UNICOS = {
     ';': 'PONTOV', 
     ',': 'VIRG', 
     '.': 'PONTO', 
-    '@': 'ARRB',
+    '@': 'ARROBA',
     '{': 'LCHAVE', 
     '}': 'RCHAVE'   
 }
@@ -267,16 +267,16 @@ class LexicoCool:
 
         return False 
 
-if __name__ == "__main__":
-    with open('exemplos/primes.cl', 'r') as arquivo:
-        codigo = arquivo.read()
+# if __name__ == "__main__":
+#     with open('exemplos/hello.cl', 'r') as arquivo:
+#         codigo = arquivo.read()
 
-    lexer = LexicoCool(codigo)
+#     lexer = LexicoCool(codigo)
     
-    print(f"{'LINHA':<9} | {'TIPO':<15} | {'VALOR'}")
-    print("-" * 45)
+#     print(f"{'LINHA':<9} | {'TIPO':<15} | {'VALOR'}")
+#     print("-" * 45)
     
-    while True:
-        t = lexer._proximo_token()
-        if not t: break
-        print(t)
+#     while True:
+#         t = lexer._proximo_token()
+#         if not t: break
+#         print(t)
