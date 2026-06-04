@@ -4,3 +4,5 @@ cool-manual.pdf
 *.ipynb
 saida.txt
 string.cl
+__pycache__
+main2.py
